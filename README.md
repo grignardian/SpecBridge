@@ -2,7 +2,7 @@
 
 **Turn unclear client project requests into clear, editable project briefs — with proof.**
 
-Built by **Team Null Pointers** *(Jaypee Institute of Information Technology, Noida)* for **BriefReady — Project Brief Review** (Round 2: The Build).
+Built by **Team Null Pointers** for **BriefReady — Project Brief Review**.
 
 ---
 
@@ -245,7 +245,7 @@ All automated tests pass on the current `main` branch:
 
 ## Team Contributions
 
-**Team Name:** Null Pointers — Jaypee Institute of Information Technology, Noida
+**Team Name:** Null Pointers
 
 | Member | Role / Phase | What They Built |
 | --- | --- | --- |
