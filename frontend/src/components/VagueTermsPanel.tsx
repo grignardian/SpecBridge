@@ -71,7 +71,7 @@ export function VagueTermsPanel({ originalText }: VagueTermsPanelProps) {
             return (
               <article
                 key={detection.term}
-                className="rounded-xl border border-[var(--color-border)] bg-white p-4"
+                className="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4"
               >
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div className="flex min-w-0 flex-wrap items-center gap-2">
