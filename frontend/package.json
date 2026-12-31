@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "test": "node --test --experimental-strip-types tests/vagueTerms.test.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

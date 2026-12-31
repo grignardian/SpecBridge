@@ -1,0 +1,42 @@
+[
+  {
+    "id": "clear-inventory-dashboard",
+    "label": "Clear inventory dashboard",
+    "request_text": "Build an inventory dashboard for a 12-person warehouse team. It must support product search, stock adjustments, CSV export, and role-based access for managers and staff. Use the company logo and colours supplied in the project assets. Deliver the first release by 30 September 2026."
+  },
+  {
+    "id": "modern-community-portal",
+    "label": "Community portal with design ambiguity",
+    "request_text": "Create a modern and visually appealing community portal for local residents. Users should register, browse announcements, and submit events. The design should feel clean, friendly, and engaging, with a simple mobile experience. We would like it launched soon."
+  },
+  {
+    "id": "secure-client-portal",
+    "label": "Client portal with security ambiguity",
+    "request_text": "Build a secure client portal where customers can view invoices, upload documents, and message our support team. It should have strong security and protect sensitive business files. We need login and administrator access, but the authentication method, encryption requirements, audit logging, and compliance standards still need to be decided."
+  },
+  {
+    "id": "fast-booking-service",
+    "label": "Booking service with performance ambiguity",
+    "request_text": "Develop a booking service for three regional sports facilities. Customers should select a facility, choose an available time slot, pay online, and receive an email confirmation. The site must be fast, highly responsive, and able to handle busy periods. It should load quickly before the summer campaign begins."
+  },
+  {
+    "id": "clinic-reminder-app",
+    "label": "Clinic reminders with timeline ambiguity",
+    "request_text": "Create an appointment reminder app for a dental clinic. Staff need to create, reschedule, and cancel appointments, while patients should receive SMS reminders. The interface should be user-friendly and accessible. Please deliver the first version ASAP, with a smooth rollout and no delays."
+  },
+  {
+    "id": "artisan-store-budget",
+    "label": "Artisan store with budget ambiguity",
+    "request_text": "Build an attractive online store for an independent craft business with about 80 products. Include product pages, shopping cart, card payments, order emails, and a basic admin area. The store should look premium and be affordable and cost-effective, but no budget range or payment provider has been selected yet."
+  },
+  {
+    "id": "training-platform-mixed",
+    "label": "Training platform with mixed requirements",
+    "request_text": "We need a learning platform for approximately 500 employees. Administrators must create courses, upload videos, assign training, and export completion reports. Employees should sign in with company email and resume lessons across devices. The platform should be flexible, scalable, and easy to use, with support for our existing identity provider."
+  },
+  {
+    "id": "delivery-operations-tool",
+    "label": "Delivery operations tool with multiple ambiguities",
+    "request_text": "Create an all-in-one delivery operations tool for a small food distributor. Drivers need mobile access to routes, delivery notes, proof-of-delivery photos, and customer signatures. Managers need live status updates and weekly reports. The solution should be innovative, reliable, real-time, and production-ready, with a reasonable price and a quick launch, but the target update delay, reliability target, budget, and launch date are not yet defined."
+  }
+]
