@@ -203,7 +203,7 @@ export function SpecBridgeWorkspace() {
                     onClick={() => setMobilePane("findings")}
                     className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
                       mobilePane === "findings"
-                        ? "bg-white text-[var(--color-ink)] shadow-xs"
+                        ? "bg-[var(--color-surface)] text-[var(--color-ink)] shadow-xs"
                         : "text-[var(--color-ink-muted)]"
                     }`}
                   >
@@ -215,7 +215,7 @@ export function SpecBridgeWorkspace() {
                     onClick={() => setMobilePane("original")}
                     className={`rounded-md px-2.5 py-1 text-xs font-medium transition ${
                       mobilePane === "original"
-                        ? "bg-white text-[var(--color-ink)] shadow-xs"
+                        ? "bg-[var(--color-surface)] text-[var(--color-ink)] shadow-xs"
                         : "text-[var(--color-ink-muted)]"
                     }`}
                   >

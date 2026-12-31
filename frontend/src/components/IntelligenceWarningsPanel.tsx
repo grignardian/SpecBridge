@@ -54,7 +54,7 @@ export function IntelligenceWarningsPanel({
           <div className="flex items-center gap-2 text-xs font-semibold text-[var(--color-ink)]">
             <SearchCode className="h-4 w-4 text-[var(--color-unclear-text)]" aria-hidden="true" />
             <span>Vague Wording Detected</span>
-            <span className="ml-auto rounded-full bg-white px-2 py-0.5 text-[11px] font-semibold tabular-nums text-[var(--color-ink-muted)]">
+            <span className="ml-auto rounded-full bg-[var(--color-surface)] px-2 py-0.5 text-[11px] font-semibold tabular-nums text-[var(--color-ink-muted)]">
               {vagueTerms.length}
             </span>
           </div>
@@ -67,7 +67,7 @@ export function IntelligenceWarningsPanel({
               {vagueTerms.map((vt, idx) => (
                 <li
                   key={`${vt.term}-${idx}`}
-                  className="rounded-lg border border-[var(--color-unclear-border)] bg-white p-2.5 text-xs"
+                  className="rounded-lg border border-[var(--color-unclear-border)] bg-[var(--color-surface)] p-2.5 text-xs"
                 >
                   <span className="inline-block rounded bg-[var(--color-unclear-bg)] px-1.5 py-0.5 font-mono text-[11px] font-semibold text-[var(--color-unclear-text)]">
                     &ldquo;{vt.term}&rdquo;
@@ -84,7 +84,7 @@ export function IntelligenceWarningsPanel({
           <div className="flex items-center gap-2 text-xs font-semibold text-[var(--color-ink)]">
             <Lightbulb className="h-4 w-4 text-[var(--color-lavender-text)]" aria-hidden="true" />
             <span>Possible Assumptions (Unconfirmed)</span>
-            <span className="ml-auto rounded-full bg-white px-2 py-0.5 text-[11px] font-semibold tabular-nums text-[var(--color-ink-muted)]">
+            <span className="ml-auto rounded-full bg-[var(--color-surface)] px-2 py-0.5 text-[11px] font-semibold tabular-nums text-[var(--color-ink-muted)]">
               {possibleAssumptions.length}
             </span>
           </div>
@@ -97,7 +97,7 @@ export function IntelligenceWarningsPanel({
               {possibleAssumptions.map((item, idx) => (
                 <li
                   key={idx}
-                  className="flex items-start gap-2 rounded-lg border border-[var(--color-border)] bg-white p-2.5"
+                  className="flex items-start gap-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] p-2.5"
                 >
                   <span className="mt-0.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-lavender-text)]" />
                   <span>{item}</span>
@@ -112,7 +112,7 @@ export function IntelligenceWarningsPanel({
           <div className="flex items-center gap-2 text-xs font-semibold text-[var(--color-ink)]">
             <GitBranch className="h-4 w-4 text-[var(--color-accent)]" aria-hidden="true" />
             <span>Missing Dependencies</span>
-            <span className="ml-auto rounded-full bg-white px-2 py-0.5 text-[11px] font-semibold tabular-nums text-[var(--color-ink-muted)]">
+            <span className="ml-auto rounded-full bg-[var(--color-surface)] px-2 py-0.5 text-[11px] font-semibold tabular-nums text-[var(--color-ink-muted)]">
               {missingDependencies.length}
             </span>
           </div>
@@ -125,7 +125,7 @@ export function IntelligenceWarningsPanel({
               {missingDependencies.map((dep, idx) => (
                 <li
                   key={idx}
-                  className="flex items-start gap-2 rounded-lg border border-[var(--color-border)] bg-white p-2.5"
+                  className="flex items-start gap-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] p-2.5"
                 >
                   <span className="mt-0.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--color-accent)]" />
                   <span>{dep}</span>
@@ -140,7 +140,7 @@ export function IntelligenceWarningsPanel({
           <div className="flex items-center gap-2 text-xs font-semibold text-[var(--color-ink)]">
             <AlertTriangle className="h-4 w-4 text-[var(--color-missing-text)]" aria-hidden="true" />
             <span>Potential Conflicting Requirements</span>
-            <span className="ml-auto rounded-full bg-white px-2 py-0.5 text-[11px] font-semibold tabular-nums text-[var(--color-ink-muted)]">
+            <span className="ml-auto rounded-full bg-[var(--color-surface)] px-2 py-0.5 text-[11px] font-semibold tabular-nums text-[var(--color-ink-muted)]">
               {conflictingRequirements.length}
             </span>
           </div>

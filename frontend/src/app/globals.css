@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
+
   --color-canvas: #f5f5f2;
   --color-surface: #ffffff;
+  --color-surface-elevated: #ffffff;
   --color-border: #e3e2dc;
   --color-border-strong: #c8c6bc;
   --color-ink: #14181f;
@@ -11,11 +14,16 @@
   --color-ink-subtle: #8b939f;
   --color-focus: #1d4ed8;
 
-  /* Mapped to original neutral/ink palette */
+  /* Primary accent (buttons, active pills, logo mark) */
   --color-accent: #14181f;
   --color-accent-hover: #232a36;
+  --color-accent-text: #ffffff;
+  --color-accent-muted: rgba(255, 255, 255, 0.78);
   --color-accent-soft: #f5f5f2;
+
+  /* Neutral tag palette */
   --color-lavender-bg: #f5f5f2;
+  --color-lavender-bg-hover: #eae9e3;
   --color-lavender-border: #e3e2dc;
   --color-lavender-text: #374151;
 
@@ -23,14 +31,67 @@
   --color-confirmed-text: #0f6e4a;
   --color-confirmed-bg: #ebf7f1;
   --color-confirmed-border: #b6e2cd;
+  --color-confirmed-mark-active: #9ce0c2;
+  --color-confirmed-mark-active-text: #08452e;
+  --color-confirmed-mark-hover: #d0f0e1;
 
   --color-unclear-text: #8a5300;
   --color-unclear-bg: #fef6e4;
   --color-unclear-border: #f0d086;
+  --color-unclear-mark-active: #f9df96;
+  --color-unclear-mark-active-text: #5e3800;
+  --color-unclear-mark-hover: #fcebc0;
 
   --color-missing-text: #9e2a2b;
   --color-missing-bg: #fdefef;
   --color-missing-border: #edc0c0;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-canvas: #0d1117;
+  --color-surface: #151b23;
+  --color-surface-elevated: #1c2430;
+  --color-border: #26303d;
+  --color-border-strong: #394657;
+  --color-ink: #eef2f6;
+  --color-ink-secondary: #cbd5e1;
+  --color-ink-muted: #94a3b8;
+  --color-ink-subtle: #64748b;
+  --color-focus: #60a5fa;
+
+  /* Primary accent flips cleanly for high contrast on dark surfaces */
+  --color-accent: #eef2f6;
+  --color-accent-hover: #dce3ec;
+  --color-accent-text: #0d1117;
+  --color-accent-muted: rgba(13, 17, 23, 0.72);
+  --color-accent-soft: #1c2430;
+
+  /* Neutral tag palette */
+  --color-lavender-bg: #1c2430;
+  --color-lavender-bg-hover: #253040;
+  --color-lavender-border: #2f3b4c;
+  --color-lavender-text: #cbd5e1;
+
+  /* Semantic finding colors tuned for dark surfaces */
+  --color-confirmed-text: #6ee7b7;
+  --color-confirmed-bg: #0f2922;
+  --color-confirmed-border: #1e5746;
+  --color-confirmed-mark-active: #1a5443;
+  --color-confirmed-mark-active-text: #d1fae5;
+  --color-confirmed-mark-hover: #143a2f;
+
+  --color-unclear-text: #fcd34d;
+  --color-unclear-bg: #2a200d;
+  --color-unclear-border: #6b4e16;
+  --color-unclear-mark-active: #573e11;
+  --color-unclear-mark-active-text: #fef3c7;
+  --color-unclear-mark-hover: #3b2d12;
+
+  --color-missing-text: #fca5a5;
+  --color-missing-bg: #2d1518;
+  --color-missing-border: #6b262d;
 }
 
 @layer base {
@@ -47,5 +108,10 @@
   ::selection {
     background-color: #dbeafe;
     color: #14181f;
+  }
+
+  html[data-theme="dark"] ::selection {
+    background-color: #1e3a5f;
+    color: #eef2f6;
   }
 }

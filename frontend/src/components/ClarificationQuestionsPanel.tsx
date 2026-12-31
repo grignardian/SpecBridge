@@ -173,7 +173,7 @@ export function ClarificationQuestionsPanel({
           <button
             type="button"
             onClick={handleAddQuestion}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-border)] bg-white px-3 py-1.5 text-xs font-medium text-[var(--color-ink-secondary)] transition hover:border-[var(--color-border-strong)] hover:bg-[var(--color-canvas)]"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-xs font-medium text-[var(--color-ink-secondary)] transition hover:border-[var(--color-border-strong)] hover:bg-[var(--color-canvas)]"
           >
             <Plus className="h-3.5 w-3.5" aria-hidden="true" />
             Add Question
@@ -183,7 +183,7 @@ export function ClarificationQuestionsPanel({
             type="button"
             onClick={() => void handleCopyAll()}
             disabled={questions.length === 0}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--color-accent)] px-3.5 py-1.5 text-xs font-semibold text-white shadow-xs transition hover:bg-[var(--color-accent-hover)] disabled:opacity-50"
+            className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--color-accent)] px-3.5 py-1.5 text-xs font-semibold text-[var(--color-accent-text)] shadow-xs transition hover:bg-[var(--color-accent-hover)] disabled:opacity-50"
           >
             {copiedAll ? (
               <>
@@ -219,7 +219,7 @@ export function ClarificationQuestionsPanel({
                 {/* Main question row */}
                 <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
                   <div className="flex shrink-0 items-center gap-2">
-                    <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white text-xs font-bold tabular-nums text-[var(--color-ink-secondary)] ring-1 ring-[var(--color-border)]">
+                    <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[var(--color-surface)] text-xs font-bold tabular-nums text-[var(--color-ink-secondary)] ring-1 ring-[var(--color-border)]">
                       {idx + 1}
                     </span>
                     <span
@@ -239,7 +239,7 @@ export function ClarificationQuestionsPanel({
                       value={q.question}
                       onChange={(e) => handleQuestionChange(q.id, e.target.value)}
                       placeholder="Enter clarification question for the client..."
-                      className="w-full rounded-lg border border-[var(--color-border)] bg-white px-3 py-1.5 text-sm text-[var(--color-ink)] placeholder:text-[var(--color-ink-subtle)] focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-[var(--color-focus)]"
+                      className="w-full rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-ink)] placeholder:text-[var(--color-ink-subtle)] focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-[var(--color-focus)]"
                     />
                   </div>
 
@@ -248,7 +248,7 @@ export function ClarificationQuestionsPanel({
                       type="button"
                       onClick={() => void handleCopySingle(q.id, q.question)}
                       disabled={q.question.trim().length === 0}
-                      className="inline-flex items-center gap-1 rounded-lg border border-[var(--color-border)] bg-white px-2.5 py-1.5 text-xs font-medium text-[var(--color-ink-secondary)] transition hover:border-[var(--color-border-strong)] hover:bg-[var(--color-canvas)] disabled:opacity-45"
+                      className="inline-flex items-center gap-1 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1.5 text-xs font-medium text-[var(--color-ink-secondary)] transition hover:border-[var(--color-border-strong)] hover:bg-[var(--color-canvas)] disabled:opacity-45"
                       aria-label={`Copy question ${idx + 1}`}
                     >
                       {isCopied ? (
@@ -284,7 +284,7 @@ export function ClarificationQuestionsPanel({
                         Answered
                       </span>
                     ) : (
-                      <span className="inline-flex items-center gap-1 rounded-full border border-[var(--color-border)] bg-white px-2 py-0.5 text-[11px] font-medium text-[var(--color-ink-muted)]">
+                      <span className="inline-flex items-center gap-1 rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-2 py-0.5 text-[11px] font-medium text-[var(--color-ink-muted)]">
                         <Clock className="h-3 w-3" aria-hidden="true" />
                         Awaiting Response
                       </span>
@@ -315,7 +315,7 @@ export function ClarificationQuestionsPanel({
 
                 {/* Expandable multiline answer editor */}
                 {isExpanded && (
-                  <div className="mt-2.5 space-y-2 rounded-lg border border-[var(--color-border)] bg-white p-3 sm:ml-8">
+                  <div className="mt-2.5 space-y-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] p-3 sm:ml-8">
                     <label htmlFor={`answer-input-${q.id}`} className="sr-only">
                       Client response for question {idx + 1}
                     </label>
@@ -325,7 +325,7 @@ export function ClarificationQuestionsPanel({
                       value={draftAnswers[q.id] ?? ""}
                       onChange={(e) => handleDraftChange(q.id, e.target.value)}
                       placeholder="Enter the client's response..."
-                      className="w-full resize-y rounded-lg border border-[var(--color-border)] bg-[var(--color-canvas)]/50 px-3 py-2 text-xs leading-relaxed text-[var(--color-ink)] placeholder:text-[var(--color-ink-subtle)] focus:bg-white focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-[var(--color-focus)]"
+                      className="w-full resize-y rounded-lg border border-[var(--color-border)] bg-[var(--color-canvas)]/50 px-3 py-2 text-xs leading-relaxed text-[var(--color-ink)] placeholder:text-[var(--color-ink-subtle)] focus:bg-[var(--color-surface)] focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-[var(--color-focus)]"
                     />
                     <div className="flex items-center justify-between gap-2">
                       <span className="text-[11px] text-[var(--color-ink-muted)]">
@@ -335,14 +335,14 @@ export function ClarificationQuestionsPanel({
                         <button
                           type="button"
                           onClick={() => toggleExpandAnswer(q)}
-                          className="rounded-md border border-[var(--color-border)] bg-white px-2.5 py-1 text-xs font-medium text-[var(--color-ink-secondary)] hover:bg-[var(--color-canvas)]"
+                          className="rounded-md border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-xs font-medium text-[var(--color-ink-secondary)] hover:bg-[var(--color-canvas)]"
                         >
                           Cancel
                         </button>
                         <button
                           type="button"
                           onClick={() => handleSaveAnswer(q.id)}
-                          className="rounded-md bg-[var(--color-accent)] px-3 py-1 text-xs font-semibold text-white transition hover:bg-[var(--color-accent-hover)]"
+                          className="rounded-md bg-[var(--color-accent)] px-3 py-1 text-xs font-semibold text-[var(--color-accent-text)] transition hover:bg-[var(--color-accent-hover)]"
                         >
                           Save Answer
                         </button>

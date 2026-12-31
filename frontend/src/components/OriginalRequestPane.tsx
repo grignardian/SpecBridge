@@ -98,13 +98,13 @@ function buildHighlightedSegments(
 function getMarkStyles(status: RequirementStatus | undefined, isActive: boolean): string {
   if (status === "Confirmed") {
     return isActive
-      ? "bg-[#9CE0C2] text-[#08452E] ring-2 ring-[#0F6E4A]/40"
-      : "bg-[var(--color-confirmed-bg)] text-[var(--color-confirmed-text)] hover:bg-[#D0F0E1]";
+      ? "bg-[var(--color-confirmed-mark-active)] text-[var(--color-confirmed-mark-active-text)] ring-2 ring-[var(--color-confirmed-text)]/40"
+      : "bg-[var(--color-confirmed-bg)] text-[var(--color-confirmed-text)] hover:bg-[var(--color-confirmed-mark-hover)]";
   }
   if (status === "Unclear") {
     return isActive
-      ? "bg-[#F9DF96] text-[#5E3800] ring-2 ring-[#8A5300]/35"
-      : "bg-[var(--color-unclear-bg)] text-[var(--color-unclear-text)] hover:bg-[#FCEBC0]";
+      ? "bg-[var(--color-unclear-mark-active)] text-[var(--color-unclear-mark-active-text)] ring-2 ring-[var(--color-unclear-text)]/35"
+      : "bg-[var(--color-unclear-bg)] text-[var(--color-unclear-text)] hover:bg-[var(--color-unclear-mark-hover)]";
   }
   return "bg-[var(--color-canvas)] text-[var(--color-ink)]";
 }
@@ -155,7 +155,7 @@ export function OriginalRequestPane({
           className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-1 text-[11px] font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] ${
             showAllQuotes
               ? "border-[var(--color-border-strong)] bg-[var(--color-canvas)] text-[var(--color-ink)]"
-              : "border-[var(--color-border)] bg-white text-[var(--color-ink-muted)] hover:text-[var(--color-ink)]"
+              : "border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink-muted)] hover:text-[var(--color-ink)]"
           }`}
         >
           <Eye className="h-3 w-3" aria-hidden="true" />

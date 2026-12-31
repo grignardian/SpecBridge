@@ -85,7 +85,7 @@ export function RequestInputPanel({
               type="button"
               onClick={handleLoadDefaultExample}
               disabled={isLoading}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-lavender-border)] bg-[var(--color-lavender-bg)] px-3 py-1.5 text-xs font-semibold text-[var(--color-lavender-text)] transition hover:bg-[#e0e7ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] disabled:opacity-50"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-lavender-border)] bg-[var(--color-lavender-bg)] px-3 py-1.5 text-xs font-semibold text-[var(--color-lavender-text)] transition hover:bg-[var(--color-lavender-bg-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] disabled:opacity-50"
             >
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               Example Request
@@ -110,14 +110,14 @@ export function RequestInputPanel({
                   aria-pressed={isSelected}
                   className={`rounded-lg border px-3 py-1.5 text-left text-xs transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] disabled:opacity-50 ${
                     isSelected
-                      ? "border-[var(--color-accent)] bg-[var(--color-accent)] text-white"
-                      : "border-[var(--color-border)] bg-[var(--color-canvas)] text-[var(--color-ink-secondary)] hover:border-[var(--color-border-strong)] hover:bg-white"
+                      ? "border-[var(--color-accent)] bg-[var(--color-accent)] text-[var(--color-accent-text)]"
+                      : "border-[var(--color-border)] bg-[var(--color-canvas)] text-[var(--color-ink-secondary)] hover:border-[var(--color-border-strong)] hover:bg-[var(--color-surface)]"
                   }`}
                 >
                   <span className="font-medium">{preset.title}</span>
                   <span
                     className={`ml-1.5 hidden sm:inline ${
-                      isSelected ? "text-blue-100" : "text-[var(--color-ink-muted)]"
+                      isSelected ? "text-[var(--color-accent-muted)]" : "text-[var(--color-ink-muted)]"
                     }`}
                   >
                     — {preset.subtitle}
@@ -144,7 +144,7 @@ export function RequestInputPanel({
             aria-describedby={
               validationError ? "request-validation-error privacy-notice" : "privacy-notice"
             }
-            className={`w-full resize-y rounded-xl border bg-[var(--color-canvas)]/60 px-4 py-3 text-sm leading-relaxed text-[var(--color-ink)] placeholder:text-[var(--color-ink-subtle)] transition focus:bg-white focus-visible:outline-2 focus-visible:outline-offset-0 ${
+            className={`w-full resize-y rounded-xl border bg-[var(--color-canvas)]/60 px-4 py-3 text-sm leading-relaxed text-[var(--color-ink)] placeholder:text-[var(--color-ink-subtle)] transition focus:bg-[var(--color-surface)] focus-visible:outline-2 focus-visible:outline-offset-0 ${
               validationError || isOverLimit
                 ? "border-[var(--color-missing-border)] focus-visible:outline-[var(--color-missing-text)]"
                 : "border-[var(--color-border)] focus-visible:outline-[var(--color-focus)]"
@@ -202,7 +202,7 @@ export function RequestInputPanel({
               type="button"
               onClick={onClear}
               disabled={isLoading || value.length === 0}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-border)] bg-white px-3.5 py-2 text-sm font-medium text-[var(--color-ink-secondary)] transition hover:border-[var(--color-border-strong)] hover:bg-[var(--color-canvas)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] disabled:cursor-not-allowed disabled:opacity-45"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 py-2 text-sm font-medium text-[var(--color-ink-secondary)] transition hover:border-[var(--color-border-strong)] hover:bg-[var(--color-canvas)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] disabled:cursor-not-allowed disabled:opacity-45"
             >
               <Eraser className="h-4 w-4" aria-hidden="true" />
               Reset
@@ -212,12 +212,12 @@ export function RequestInputPanel({
               type="button"
               onClick={onSubmit}
               disabled={isLoading || (!canSubmit && trimmedLength === 0 && false)}
-              className="inline-flex items-center gap-2 rounded-lg bg-[var(--color-accent)] px-5 py-2 text-sm font-semibold text-white shadow-xs transition hover:bg-[var(--color-accent-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] disabled:cursor-not-allowed disabled:opacity-60"
+              className="inline-flex items-center gap-2 rounded-lg bg-[var(--color-accent)] px-5 py-2 text-sm font-semibold text-[var(--color-accent-text)] shadow-xs transition hover:bg-[var(--color-accent-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {isLoading ? (
                 <>
                   <span
-                    className="h-4 w-4 animate-spin rounded-full border-2 border-white/30 border-t-white"
+                    className="h-4 w-4 animate-spin rounded-full border-2 border-[var(--color-accent-text)]/30 border-t-[var(--color-accent-text)]"
                     aria-hidden="true"
                   />
                   Analyzing…

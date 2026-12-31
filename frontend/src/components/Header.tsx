@@ -1,4 +1,5 @@
 import { FileCheck2, RotateCcw, ShieldCheck } from "lucide-react";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 interface HeaderProps {
   hasResults?: boolean;
@@ -11,7 +12,7 @@ export function Header({ hasResults = false, onReset }: HeaderProps) {
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <div className="flex items-center gap-3">
           <div
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--color-accent)] text-white shadow-xs"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--color-accent)] text-[var(--color-accent-text)] shadow-xs"
             aria-hidden="true"
           >
             <FileCheck2 className="h-5 w-5" />
@@ -68,7 +69,7 @@ export function Header({ hasResults = false, onReset }: HeaderProps) {
             <button
               type="button"
               onClick={onReset}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-border)] bg-white px-3 py-1.5 text-xs font-medium text-[var(--color-ink-secondary)] transition hover:border-[var(--color-border-strong)] hover:bg-[var(--color-canvas)]"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-1.5 text-xs font-medium text-[var(--color-ink-secondary)] transition hover:border-[var(--color-border-strong)] hover:bg-[var(--color-canvas)]"
             >
               <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
               New Request
@@ -82,6 +83,8 @@ export function Header({ hasResults = false, onReset }: HeaderProps) {
             <ShieldCheck className="h-3.5 w-3.5 text-[var(--color-confirmed-text)]" />
             Proof-first review
           </span>
+
+          <ThemeToggle />
         </div>
       </div>
     </header>

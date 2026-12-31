@@ -130,7 +130,7 @@ export function FindingsListPane({
               onSelectItemById(isActive ? null : item.id);
             }
           }}
-          className={`cursor-pointer rounded-xl border bg-white p-4 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] ${
+          className={`cursor-pointer rounded-xl border bg-[var(--color-surface)] p-4 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] ${
             isActive
               ? meta.cardBorderActive
               : "border-[var(--color-border)] hover:border-[var(--color-border-strong)]"
@@ -251,16 +251,16 @@ export function FindingsListPane({
                 onClick={() => setFilter(option.value)}
                 className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] ${
                   isSelected
-                    ? "border-[var(--color-accent)] bg-[var(--color-accent)] text-white"
-                    : "border-[var(--color-border)] bg-[var(--color-canvas)] text-[var(--color-ink-secondary)] hover:border-[var(--color-border-strong)] hover:bg-white"
+                    ? "border-[var(--color-accent)] bg-[var(--color-accent)] text-[var(--color-accent-text)]"
+                    : "border-[var(--color-border)] bg-[var(--color-canvas)] text-[var(--color-ink-secondary)] hover:border-[var(--color-border-strong)] hover:bg-[var(--color-surface)]"
                 }`}
               >
                 <span>{option.label}</span>
                 <span
                   className={`rounded-full px-1.5 py-0.5 text-[10px] tabular-nums leading-none ${
                     isSelected
-                      ? "bg-white/20 text-white"
-                      : "bg-white text-[var(--color-ink-muted)]"
+                      ? "bg-[var(--color-accent-text)]/20 text-[var(--color-accent-text)]"
+                      : "bg-[var(--color-surface)] text-[var(--color-ink-muted)]"
                   }`}
                 >
                   {option.count}
@@ -290,7 +290,7 @@ export function FindingsListPane({
                     — {meta.sectionSubtitle}
                   </span>
                 </div>
-                <span className="rounded-full bg-white/80 px-2 py-0.5 text-[11px] font-semibold tabular-nums">
+                <span className="rounded-full bg-[var(--color-surface)]/80 px-2 py-0.5 text-[11px] font-semibold tabular-nums">
                   {sectionItems.length}
                 </span>
               </div>

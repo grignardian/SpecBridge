@@ -89,7 +89,7 @@ export function ErrorBanner({
           <button
             type="button"
             onClick={onRetry}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-missing-border)] bg-white px-3 py-1.5 text-xs font-medium text-[var(--color-missing-text)] transition hover:bg-[var(--color-missing-bg)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-missing-text)]"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--color-missing-border)] bg-[var(--color-surface)] px-3 py-1.5 text-xs font-medium text-[var(--color-missing-text)] transition hover:bg-[var(--color-missing-bg)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-missing-text)]"
           >
             <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
             Retry
@@ -99,7 +99,7 @@ export function ErrorBanner({
             <button
               type="button"
               onClick={onUseMockFallback}
-              className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--color-ink)] px-3 py-1.5 text-xs font-medium text-white transition hover:bg-[#232A36] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)]"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--color-accent)] px-3 py-1.5 text-xs font-medium text-[var(--color-accent-text)] transition hover:bg-[var(--color-accent-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)]"
             >
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               Preview with demo data
